@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    table,
+    tr,
+    td {
+      border: 1px solid #ccc;
+      border-collapse: collapse;
+      /* 合并边框线，不出现双线间距 */
+    }
+
+    tr {
+      height: 40px;
+      width: 100px;
+      cursor: pointer;
+      /* 光标类型，pointer提示用户可以点 */
+    }
+  </style>
+</head>
+
+<body>
+
+  <script>
+    let students = [
+      { uname: '帅比', age: 19, gender: '男', hometown: 'sz' },
+      { uname: '豪猪', age: 19, gender: '处男', hometown: 'sz' },
+      { uname: '爆', age: 19, gender: '男娘', hometown: 'sz' },
+      { uname: '护自己', age: 9, gender: 'chick', hometown: 'sz' }
+
+    ]
+    document.write(`<table>`)
+    // 表格的开头和结尾都要输出，保证完整的结构
+    document.write(`<tr>
+      <td>序号</td>
+      <td>姓名</td>
+      <td>年龄</td>
+      <td>性别</td>
+      <td>家乡</td>
+    </tr>
+    `)
+    // 表头部分的输出
+    for (let i = 0; i < students.length; i++) {
+      document.write(`<tr>
+      <td>${i + 1}</td>
+      <td>${students[i].uname}</td>
+      <td>${students[i].age}</td>
+      <td>${students[i].gender}</td>
+      <td>${students[i].hometown}</td>
+    </tr>`)
+      // 用for循环输出表格中的每一行，对每一个都获取对象数组中对应的值
+    }
+
+    document.write(`</table>`)
+  </script>
+</body>
+
+</html>

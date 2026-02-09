@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    /* 先搭建边框，写个模板，再用js改 */
+    h2 {
+      text-align: center;
+    }
+
+    table {
+      border-collapse: collapse;
+      /* 消除边框重叠 */
+      height: 80px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    th {
+      padding: 5px 30px;
+    }
+
+    table,
+    th,
+    td {
+      border: 4px solid #333;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>订单确认</h2>
+
+  <script>
+    let price = +prompt('输入价格');
+    let num = +prompt('输入数量');
+    let address = prompt('输入地址');
+    let total = price * num;
+    document.write(`
+    <table>
+    <tr>
+      <th>商品名称</th>
+      <th>商品价格</th>
+      <th>商品数量</th>
+      <th>总价</th>
+      <th>收货地址</th>
+    </tr>
+    <tr>
+      <td>小米手机</td>
+      <td>${price}yuan</td>
+      <td>${num}</td>
+      <td>${total}</td>
+      <td>${address}</td>
+    </tr>
+  </table>
+    `)
+    // 把table全部复制到script中，用doc输出
+    // 要变得部分就用${}
+  </script>
+</body>
+
+</html>

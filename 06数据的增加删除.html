@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    let arr = [100, 2, 28, 24, 4, 63, 78, 5, 43, 1, 5];
+    let newArr = [];
+    for (let i = 0; i < arr.length; i++) {
+      if (arr[i] > 47) {
+        newArr.push(arr[i]);
+        // push可以往新数组里加东西，加在后面，unshift加在前面
+      }
+    }
+
+    document.write(newArr);
+    document.write('<br>');
+    arr.pop();
+    // 删最后一个
+    document.write(arr);
+    document.write('<br>');
+    arr.shift();
+    // 删第一个
+    document.write(arr);
+    document.write('<br>');
+    arr.splice(2, 2);
+    // 下标2开始删，删两个
+    document.write(arr);
+    document.write('<br>');
+
+  </script>
+</body>
+
+</html>
